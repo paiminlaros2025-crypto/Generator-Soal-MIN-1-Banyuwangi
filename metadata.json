@@ -1,0 +1,5 @@
+{
+  "name": "Generator Soal MIN 1 Banyuwangi",
+  "description": "A web application to generate exam questions and grids based on curriculum standards for MIN 1 Banyuwangi, including validation and export features to Excel and Word.",
+  "requestFramePermissions": []
+}
